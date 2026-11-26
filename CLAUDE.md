@@ -1,0 +1,16 @@
+# checklist-seo-geo (plugin Claude Code)
+
+Plugin et catalogue (marketplace) à la racine du dépôt : `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, skills `skills/audit` et `skills/fix`.
+
+Les skills lisent en direct les versions Markdown de https://checklist-seo-geo.com (`/{langue}/checklist.md`, filtres `?modules=` et `?priorities=`, fiches en `.md`) : une modification du contenu des fiches ne demande rien ici.
+
+À mettre à jour quand le site change (code source : dépôt `MG-Digital/seo-geo-checklist`) :
+
+- nombre de tâches (896), de thèmes (47), d'environnements (30), langues publiées (en, fr, es, de) : `plugin.json`, `marketplace.json`, `skills/*/SKILL.md`, `README.md`, `assets/*.svg` ;
+- liste des environnements, modules (`local`, `ecommerce`, `saas`, `international`, `migration`), priorités (`P0` à `P3`), intitulés de section des fiches, format des lignes de `checklist.md`, forme des URL : `skills/*/SKILL.md` ;
+- répartition par partie et par priorité : `assets/checklist.svg` ;
+- les numéros de tâche cités dans `assets/banner.svg` doivent exister.
+
+Les SVG de `assets/` sont générés par `python3 scripts/make-assets.py` (chiffres en dur dans le script) : modifier le script puis le relancer, garder le style (fond #0b0c0e, accent #c6f432) et vérifier le rendu dans un navigateur.
+
+Après chaque changement : `claude plugin validate .`, augmenter `version` dans `.claude-plugin/plugin.json` (sinon les utilisateurs ne reçoivent pas la mise à jour), tester avec `claude --plugin-dir .`.
