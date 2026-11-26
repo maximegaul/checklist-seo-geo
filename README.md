@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://checklist-seo-geo.com"><img src="https://img.shields.io/badge/checklist--seo--geo.com-896_checks-c6f432?labelColor=0b0c0e&style=flat-square" alt="896 checks"></a>
-  <img src="https://img.shields.io/badge/Claude_Code-plugin-c6f432?labelColor=0b0c0e&style=flat-square" alt="Claude Code plugin">
+  <img src="https://img.shields.io/badge/plugin-Claude_Code_·_Codex_·_Cursor-c6f432?labelColor=0b0c0e&style=flat-square" alt="Plugin for Claude Code, Codex and Cursor">
   <img src="https://img.shields.io/badge/languages-en_·_fr_·_es_·_de-eceef1?labelColor=0b0c0e&style=flat-square" alt="Languages: English, French, Spanish, German">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-eceef1?labelColor=0b0c0e&style=flat-square" alt="MIT licence"></a>
 </p>
@@ -19,7 +19,9 @@
 
 ## Install
 
-In Claude Code, run these two commands one after the other (not pasted together):
+### Claude Code
+
+Run these two commands one after the other (not pasted together):
 
 ```
 /plugin marketplace add maximegaul/checklist-seo-geo
@@ -29,9 +31,25 @@ In Claude Code, run these two commands one after the other (not pasted together)
 /plugin install checklist-seo-geo@checklist-seo-geo
 ```
 
-No account, no API key, nothing to configure: the plugin reads the public Markdown versions of the checklist and of its guides.
+### Codex
 
-## Two commands
+```
+codex plugin marketplace add maximegaul/checklist-seo-geo
+```
+
+Then install **checklist-seo-geo** from the plugins list. The skills answer to `$audit` and `$fix`, or start on their own when you ask for an SEO or GEO audit.
+
+### Cursor
+
+The plugin manifest is in `.cursor-plugin/`. A team admin can import this repository in the Cursor dashboard (Plugins › Add Marketplace › Import from Repo). For a single project, copy the `skills/` folder into `.cursor/skills/`. The skills show up when you type `/` in the Agent chat, or start on their own.
+
+### Any other agent
+
+`skills/audit/SKILL.md` and `skills/fix/SKILL.md` follow the open [Agent Skills](https://agentskills.io) format: copy them into the skills folder of your agent.
+
+No account, no API key, nothing to configure: the skills read the public Markdown versions of the checklist and of its guides.
+
+## Two skills
 
 | Command | What it does |
 | --- | --- |
@@ -46,7 +64,7 @@ No account, no API key, nothing to configure: the plugin reads the public Markdo
 /checklist-seo-geo:fix https://checklist-seo-geo.com/en/performance-core-web-vitals/enable-brotli-gzip
 ```
 
-Claude also reaches for these skills on its own when you ask for an SEO or GEO audit.
+In Claude Code, the skills are `/checklist-seo-geo:audit` and `/checklist-seo-geo:fix`; in Codex, `$audit` and `$fix`. Every agent also reaches for them on its own when you ask for an SEO or GEO audit.
 
 <p align="center">
   <img src="assets/how-it-works.svg" alt="How it works: reads your project, fetches the checklist, fixes the code, writes the report" width="100%">
