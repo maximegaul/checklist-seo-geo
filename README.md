@@ -19,10 +19,13 @@
 
 ## Install
 
-In Claude Code:
+In Claude Code, run these two commands one after the other (not pasted together):
 
 ```
 /plugin marketplace add maximegaul/checklist-seo-geo
+```
+
+```
 /plugin install checklist-seo-geo@checklist-seo-geo
 ```
 
