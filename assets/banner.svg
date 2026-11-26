@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="checklist-seo-geo: a Claude Code plugin that audits and fixes your project with 896 SEO and GEO checks">
+<title>checklist-seo-geo: a Claude Code plugin that audits and fixes your project with 896 SEO and GEO checks</title>
+<defs>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045"/></pattern>
+  <radialGradient id="glow" cx="100%" cy="0%" r="70%"><stop offset="0" stop-color="#c6f432" stop-opacity="0.22"/><stop offset="1" stop-color="#c6f432" stop-opacity="0"/></radialGradient>
+  <radialGradient id="glow2" cx="0%" cy="100%" r="60%"><stop offset="0" stop-color="#c6f432" stop-opacity="0.08"/><stop offset="1" stop-color="#c6f432" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1280" height="640" rx="24" fill="#0b0c0e"/>
+<rect width="1280" height="640" rx="24" fill="url(#grid)"/>
+<rect width="1280" height="640" rx="24" fill="url(#glow)"/>
+<rect width="1280" height="640" rx="24" fill="url(#glow2)"/>
+<rect x="0.5" y="0.5" width="1279" height="639" rx="23.5" fill="none" stroke="#25282e"/>
+<g transform="translate(64 60) scale(1.25)"><rect width="32" height="32" rx="7" fill="#c6f432"/><path d="M8.5 16.8l4.8 4.8L23.5 11" fill="none" stroke="#0d0e10" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g><text x="118" y="88" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="20" fill="#eceef1" font-weight="600">checklist<tspan fill="#8b9099">-seo-geo</tspan></text>
+<g transform="translate(64 150)"><rect width="196" height="32" rx="16" fill="none" stroke="#c6f432" stroke-opacity="0.6"/><circle cx="18" cy="16" r="4" fill="#c6f432"/><text x="32" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#c6f432">Claude Code plugin</text></g>
+<text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#eceef1" letter-spacing="-1.5"><tspan x="62" y="262">896 SEO &amp; GEO checks,</tspan><tspan x="62" y="332">applied by</tspan></text>
+<rect x="62" y="386" width="330" height="16" rx="2" fill="#c6f432" opacity="0.9"/>
+<text x="62" y="402" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#eceef1" letter-spacing="-1.5">Claude Code.</text>
+<text font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" fill="#8b9099"><tspan x="64" y="458">Audit and fix any codebase with the open checklist</tspan><tspan x="64" y="488">of checklist-seo-geo.com, one guide per check and per stack.</tspan></text>
+<text x="64" y="566" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#eceef1">896</text><text x="64" y="592" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b9099">checks</text>
+<text x="196" y="566" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#eceef1">47</text><text x="196" y="592" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b9099">topics</text>
+<text x="328" y="566" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#eceef1">30</text><text x="328" y="592" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b9099">stacks</text>
+<text x="460" y="566" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#eceef1">4</text><text x="460" y="592" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b9099">languages</text>
+<g transform="translate(686 130)">
+<rect width="530" height="392" rx="14" fill="#141619" stroke="#25282e"/>
+<path d="M0 14a14 14 0 0 1 14-14h502a14 14 0 0 1 14 14v26H0z" fill="#1b1e22"/>
+<line x1="0" y1="40" x2="530" y2="40" stroke="#25282e"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f57" opacity="0.85"/>
+<circle cx="42" cy="20" r="6" fill="#febc2e" opacity="0.85"/>
+<circle cx="62" cy="20" r="6" fill="#28c840" opacity="0.85"/>
+<text x="265.0" y="25" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#8b9099">claude · my-shop</text>
+<text x="22" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15"><tspan fill="#c6f432">&gt; </tspan><tspan fill="#eceef1">/checklist-seo-geo:audit https://my-shop.com</tspan></text>
+<text x="22" y="98" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#8b9099">Stack: Next.js on Vercel · module: ecommerce</text>
+<text x="22" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#8b9099">Checklist: critical and important checks</text>
+<text x="22" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14"><tspan fill="#c6f432">✓ </tspan><tspan fill="#eceef1">03.01  Check robots.txt access and syntax</tspan></text>
+<text x="22" y="188" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14"><tspan fill="#c6f432">✓ </tspan><tspan fill="#eceef1">04.13  Use self-referencing canonicals</tspan></text>
+<text x="22" y="214" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14"><tspan fill="#ffb454">● </tspan><tspan fill="#eceef1">06.08  Enable Brotli/Gzip</tspan></text>
+<text x="22" y="240" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14"><tspan fill="#ffb454">● </tspan><tspan fill="#eceef1">20.19  Implement Product, ProductGroup and Offer</tspan></text>
+<text x="22" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14"><tspan fill="#7cc4ff">◆ </tspan><tspan fill="#eceef1">03.12  Submit sitemaps to Google and Bing</tspan></text>
+<text x="22" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14"><tspan fill="#c6f432">✓ </tspan><tspan fill="#eceef1">31.03  Configure robots.txt to match these goals</tspan></text>
+<text x="22" y="330" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13"><tspan fill="#c6f432">✓</tspan><tspan fill="#8b9099"> compliant   </tspan><tspan fill="#ffb454">●</tspan><tspan fill="#8b9099"> fixed in the code   </tspan><tspan fill="#7cc4ff">◆</tspan><tspan fill="#8b9099"> left for you</tspan></text>
+<text x="22" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#8b9099">Report written to SEO-GEO-AUDIT.md</text>
+</g>
+</svg>

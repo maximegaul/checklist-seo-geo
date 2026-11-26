@@ -1,53 +1,91 @@
-# checklist-seo-geo for Claude Code
+<p align="center">
+  <a href="https://checklist-seo-geo.com"><img src="assets/banner.svg" alt="checklist-seo-geo: a Claude Code plugin that audits and fixes your project with 896 SEO and GEO checks" width="100%"></a>
+</p>
 
-Audit and fix your project with the open SEO & GEO checklist of [checklist-seo-geo.com](https://checklist-seo-geo.com): 896 checks in 47 topics, from crawling and Core Web Vitals to structured data and visibility in AI assistants. Each check has a practical guide with one section per stack (Apache, Nginx, Cloudflare, WordPress, Shopify, Laravel, Next.js…).
+<p align="center">
+  <a href="https://checklist-seo-geo.com"><img src="https://img.shields.io/badge/checklist--seo--geo.com-896_checks-c6f432?labelColor=0b0c0e&style=flat-square" alt="896 checks"></a>
+  <img src="https://img.shields.io/badge/Claude_Code-plugin-c6f432?labelColor=0b0c0e&style=flat-square" alt="Claude Code plugin">
+  <img src="https://img.shields.io/badge/languages-en_·_fr_·_es_·_de-eceef1?labelColor=0b0c0e&style=flat-square" alt="Languages: English, French, Spanish, German">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-eceef1?labelColor=0b0c0e&style=flat-square" alt="MIT licence"></a>
+</p>
 
-The plugin reads the Markdown versions of the checklist and of its guides: nothing to configure, no account, no API key.
+<p align="center">
+  <b>Audit and fix any codebase with the open SEO &amp; GEO checklist of <a href="https://checklist-seo-geo.com">checklist-seo-geo.com</a>.</b><br>
+  Crawling, indexing, Core Web Vitals, structured data, international SEO and visibility in AI assistants:<br>
+  every check comes with a practical guide, written for your stack.
+</p>
+
+---
 
 ## Install
+
+In Claude Code:
 
 ```
 /plugin marketplace add maximegaul/checklist-seo-geo
 /plugin install checklist-seo-geo@checklist-seo-geo
 ```
 
-## Skills
+No account, no API key, nothing to configure: the plugin reads the public Markdown versions of the checklist and of its guides.
 
-### `/checklist-seo-geo:audit [site URL] [lang] [all]`
+## Two commands
 
-Audits the project in the current folder:
-
-1. identifies the stack and the type of site (local business, e-commerce, SaaS, international, migration);
-2. downloads the checklist filtered for this site, critical and important checks first (`all` for every priority);
-3. classifies each check: OK, to fix in the code, outside the code (Search Console, DNS, content…), not applicable;
-4. fixes what can be fixed, one commit per check on a separate branch, following each guide;
-5. writes `SEO-GEO-AUDIT.md` with the status of every check and the link to its guide.
+| Command | What it does |
+| --- | --- |
+| `/checklist-seo-geo:audit [site] [lang] [all]` | Audits the whole project, critical and important checks first, fixes what the code can fix and writes `SEO-GEO-AUDIT.md`. |
+| `/checklist-seo-geo:fix <check> [lang]` | Applies one check, found by number, keywords or guide URL, following the section of its guide for your stack. |
 
 ```
 /checklist-seo-geo:audit https://example.com
 /checklist-seo-geo:audit https://example.com fr all
-```
-
-### `/checklist-seo-geo:fix <check> [lang]`
-
-Applies one check, found by number, keywords or guide URL, following the section of its guide for your stack:
-
-```
-/checklist-seo-geo:fix 06.03
-/checklist-seo-geo:fix brotli
+/checklist-seo-geo:fix 06.08
+/checklist-seo-geo:fix hreflang
 /checklist-seo-geo:fix https://checklist-seo-geo.com/en/performance-core-web-vitals/enable-brotli-gzip
 ```
 
-Claude also uses these skills on its own when you ask for an SEO or GEO audit.
+Claude also reaches for these skills on its own when you ask for an SEO or GEO audit.
 
-## Languages
+<p align="center">
+  <img src="assets/how-it-works.svg" alt="How it works: reads your project, fetches the checklist, fixes the code, writes the report" width="100%">
+</p>
 
-The checklist exists in English (`en`), French (`fr`), Spanish (`es`) and German (`de`). The skills pick your language when it is one of these, otherwise English.
+## What it checks
+
+<p align="center">
+  <img src="assets/checklist.svg" alt="896 checks in 47 topics: SEO 337, GEO 193, International 162, Management 135, Industry modules 69. By priority: 347 critical, 490 important, 32 complementary, 27 experimental." width="100%">
+</p>
+
+The audit adapts the checklist to the project:
+
+- **Stack**: one section per environment in every guide: Apache, Nginx, LiteSpeed, Caddy, IIS, Cloudflare, AWS, Google Cloud, Azure, Fastly, Varnish, Plesk, cPanel, Vercel, Netlify, WordPress, Shopify, PrestaShop, Magento, Drupal, Joomla, Wix, Squarespace, Webflow, Laravel, Symfony, Next.js, Nuxt, Astro and shared hosting.
+- **Type of site**: the local business, e-commerce, SaaS, international and migration topics are kept only when they apply.
+- **Priority**: critical and important checks by default, every check with `all`.
+
+## The report
+
+Each check ends up with a status, and the report links to its guide:
+
+| Status | Meaning |
+| --- | --- |
+| ✅ OK | Already compliant. |
+| 🛠️ Code | Fixed in the code, one commit per check on a separate branch. |
+| 📋 Outside the code | Left for you: Search Console, DNS, hosting panel, content, third-party tools. |
+| ➖ Not applicable | With the reason. |
 
 ## Safety
 
-The skills only download public pages of checklist-seo-geo.com with `curl`. They never deploy, restart a service or change production settings without your approval, and show the diff before sensitive changes.
+- The skills only download public pages of checklist-seo-geo.com, with `curl`.
+- They work on a separate branch and show the diff before sensitive changes.
+- They never deploy, restart a service or change production settings without your approval.
+
+## Languages
+
+The checklist and its guides exist in English, French, Spanish and German. The skills use your language when it is one of these, otherwise English.
+
+## Without Claude Code
+
+Every page of [checklist-seo-geo.com](https://checklist-seo-geo.com) builds a ready-made prompt for Cursor, GitHub Copilot, ChatGPT or Claude, and the whole checklist is available in Markdown for any tool: [`/en/checklist.md`](https://checklist-seo-geo.com/en/checklist.md).
 
 ## Licence
 
-Plugin: MIT. Checklist and guides: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit « Checklist SEO & GEO » with a link to the source page.
+Plugin: [MIT](LICENSE). Checklist and guides: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), credit « Checklist SEO & GEO » with a link to the source page.
