@@ -13,4 +13,6 @@ Les skills lisent en direct les versions Markdown de https://checklist-seo-geo.c
 
 Les SVG de `assets/` sont générés par `python3 scripts/make-assets.py` (chiffres en dur dans le script) : modifier le script puis le relancer, garder le style (fond #0b0c0e, accent #c6f432) et vérifier le rendu dans un navigateur.
 
+`assets/social-preview.png` (1280 × 640) est la bannière rendue par Chrome sans interface : c'est l'aperçu du dépôt, à téléverser à la main dans Settings › Social preview de GitHub après chaque changement de la bannière.
+
 Après chaque changement : `claude plugin validate .`, augmenter `version` dans `.claude-plugin/plugin.json` (sinon les utilisateurs ne reçoivent pas la mise à jour), tester avec `claude --plugin-dir .`.
