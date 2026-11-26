@@ -1,0 +1,13 @@
+{
+    "name": "checklist-seo-geo",
+    "version": "1.0.0",
+    "description": "Audit and fix your project with the open SEO & GEO checklist of checklist-seo-geo.com: 896 checks, one practical guide per check and per stack.",
+    "author": {
+        "name": "Maxime Gaul",
+        "url": "https://github.com/maximegaul"
+    },
+    "homepage": "https://checklist-seo-geo.com",
+    "repository": "https://github.com/maximegaul/checklist-seo-geo",
+    "license": "MIT",
+    "keywords": ["seo", "geo", "technical-seo", "ai-search", "audit", "checklist"]
+}
