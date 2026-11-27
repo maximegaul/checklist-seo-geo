@@ -16,3 +16,5 @@ Les SVG de `assets/` sont générés par `python3 scripts/make-assets.py` (chiff
 `assets/social-preview.png` (1280 × 640) est la bannière rendue par Chrome sans interface : c'est l'aperçu du dépôt, à téléverser à la main dans Settings › Social preview de GitHub après chaque changement de la bannière.
 
 Après chaque changement : `claude plugin validate .`, augmenter `version` dans `.claude-plugin/plugin.json`, `.codex-plugin/plugin.json` et `.cursor-plugin/plugin.json` (sinon les utilisateurs ne reçoivent pas la mise à jour), ajouter la version en tête de `CHANGELOG.md`, tester avec `claude --plugin-dir .`.
+
+Téléchargements : les skills n'autorisent sans confirmation que `skills/*/fetch.sh` (`allowed-tools: Bash(${CLAUDE_SKILL_DIR}/fetch.sh *)`), copie identique dans chaque dossier de skill pour qu'il reste autonome (zip Agensi, copie Cursor). Ne jamais revenir à `Bash(curl *)` : un motif de permission ne contrôle pas les arguments après le `*`, donc il laisse passer n'importe quel hôte ou envoi de données.

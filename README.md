@@ -97,7 +97,7 @@ Each check ends up with a status, and the report links to its guide:
 
 ## Safety
 
-- The skills only download public pages of checklist-seo-geo.com, with `curl`.
+- The skills download public pages of checklist-seo-geo.com with a small script, `fetch.sh` (HTTPS GET only, that host only, output limited to `.seo-geo-*.md` files in the project folder). It is the only command they may run without asking; any other command, such as `curl` on your live site, asks for your approval.
 - They work on a separate branch and show the diff before sensitive changes.
 - They never deploy, restart a service or change production settings without your approval.
 

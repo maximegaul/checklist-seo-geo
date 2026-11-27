@@ -2,7 +2,7 @@
 name: audit
 description: Audit the current project against the open SEO & GEO checklist of checklist-seo-geo.com (897 checks, one practical guide per check), fix what can be fixed in the code and write SEO-GEO-AUDIT.md. Use when the user asks for an SEO, GEO, AI search or technical SEO audit of their codebase or website.
 argument-hint: "[site URL] [lang: en|fr|es|de] [all]"
-allowed-tools: Bash(curl *)
+allowed-tools: Bash(${CLAUDE_SKILL_DIR}/fetch.sh *)
 ---
 
 # SEO & GEO audit with checklist-seo-geo.com
@@ -10,6 +10,8 @@ allowed-tools: Bash(curl *)
 You audit the project in the current folder with the open SEO & GEO checklist published at https://checklist-seo-geo.com, then fix what can be fixed in the code. Every check has a guide that says why it matters, how to verify it and how to implement it on each server, CDN, CMS and framework: follow the guides rather than your own habits.
 
 Arguments: $ARGUMENTS
+
+Download pages of checklist-seo-geo.com only with the `fetch.sh` script of this skill: `${CLAUDE_SKILL_DIR}/fetch.sh <path> <.seo-geo-name.md>`, written exactly like that, without quotes around the script path, and with quotes around a path that contains `?` or `&`. It only reaches checklist-seo-geo.com and only writes `.seo-geo-*.md` files in the current folder, so it runs without asking. In an agent that does not set `CLAUDE_SKILL_DIR`, use the `fetch.sh` file next to this `SKILL.md`. Any other `curl`, for example on the user's live site, asks for the user's approval.
 
 ## 1. Settings
 
@@ -27,10 +29,10 @@ Identify from the repository:
 
 ## 3. Get the checklist
 
-Download the filtered checklist once, with curl rather than a web fetch tool (it is a large Markdown file, 150 to 350 KB):
+Download the filtered checklist once, with `fetch.sh` rather than a web fetch tool (it is a large Markdown file, 150 to 350 KB):
 
 ```bash
-curl -sL "https://checklist-seo-geo.com/{lang}/checklist.md?priorities=P0,P1&modules={modules}" -o .seo-geo-checklist.md
+${CLAUDE_SKILL_DIR}/fetch.sh "/{lang}/checklist.md?priorities=P0,P1&modules={modules}" .seo-geo-checklist.md
 ```
 
 - `modules`: comma-separated list of the modules that apply; leave it empty (`modules=`) when none applies.
@@ -45,7 +47,7 @@ Delete `.seo-geo-checklist.md` at the end, or add it to `.gitignore`.
 When `SEO-GEO-AUDIT.md` exists, read the date of that audit in its settings, then download the changelog of the checklist:
 
 ```bash
-curl -sL "https://checklist-seo-geo.com/{lang}/{changelog}.md" -o .seo-geo-changelog.md
+${CLAUDE_SKILL_DIR}/fetch.sh /{lang}/{changelog}.md .seo-geo-changelog.md
 ```
 
 `{changelog}` is `changelog` in English, `nouveautes` in French, `novedades` in Spanish, `neuigkeiten` in German. Dates are `YYYY-MM-DD`. Then limit the audit to:
@@ -70,7 +72,7 @@ When a check depends on the production server and you have the site address, tes
 ## 5. Fix
 
 - Work by priority: critical first, then important.
-- Before fixing a check, read its guide in Markdown (the guide URL followed by `.md`): « How to check », then the section of « How to implement » for the stack. Download it with curl when it is long.
+- Before fixing a check, read its guide in Markdown (the guide URL followed by `.md`): « How to check », then the section of « How to implement » for the stack. Download it with `fetch.sh` (`.seo-geo-guide.md`) when it is long.
 - Work on a separate branch, one commit per check, and show the user the diff before applying anything sensitive.
 - Never deploy, restart a service or change production settings without the user's explicit approval.
 - Never break what works: one canonical URL per page, no accidental `noindex`, a 301 redirect for every moved URL.
