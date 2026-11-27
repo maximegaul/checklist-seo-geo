@@ -1,6 +1,6 @@
 ---
 name: audit
-description: Audit the current project against the open SEO & GEO checklist of checklist-seo-geo.com (897 checks, one practical guide per check), fix what can be fixed in the code and write SEO-GEO-AUDIT.md. Use when the user asks for an SEO, GEO, AI search or technical SEO audit of their codebase or website.
+description: Audit the current project against the open SEO & GEO checklist of checklist-seo-geo.com (917 checks, one practical guide per check), fix what can be fixed in the code and write SEO-GEO-AUDIT.md. Use when the user asks for an SEO, GEO, AI search or technical SEO audit of their codebase or website.
 argument-hint: "[site URL] [lang: en|fr|es|de] [all]"
 allowed-tools: Bash(${CLAUDE_SKILL_DIR}/fetch.sh *)
 ---
@@ -25,7 +25,7 @@ Download pages of checklist-seo-geo.com only with the `fetch.sh` script of this 
 Identify from the repository:
 
 - The **stack**: framework or CMS, web server, CDN and host (for example Laravel on Nginx behind Cloudflare). The guides have one section per environment: Apache, Nginx, LiteSpeed, Caddy, IIS, Cloudflare, AWS, Google Cloud, Azure, Fastly, Varnish, Plesk, cPanel, Vercel, Netlify, WordPress, Shopify, PrestaShop, Magento, Drupal, Joomla, Wix, Squarespace, Webflow, Laravel, Symfony, Next.js, Nuxt, Astro, and shared hosting.
-- The **modules** that apply to the site: `local` (local business), `ecommerce`, `saas`, `international` (several languages or countries), `migration` (redesign or domain change in progress). Topics of other modules are left out.
+- The **modules** that apply to the site: `local` (local business), `ecommerce`, `saas`, `international` (several languages or countries), `migration` (redesign or domain change in progress), `media` (news site or publisher: Discover, Google News), `community` (forum, Q&A, comments or other user-generated content). Topics of other modules are left out.
 
 ## 3. Get the checklist
 
@@ -38,7 +38,7 @@ ${CLAUDE_SKILL_DIR}/fetch.sh "/{lang}/checklist.md?priorities=P0,P1&modules={mod
 - `modules`: comma-separated list of the modules that apply; leave it empty (`modules=`) when none applies.
 - `priorities`: `P0,P1` by default, `P0,P1,P2,P3` with `all`.
 
-Do not load the whole file at once. Read it topic by topic (`### ` headings) with grep or sed. Each check is one line: `- [ ] **06.03** [Title](guide URL) — summary. [Markdown](guide URL.md)`.
+Do not load the whole file at once. Read it topic by topic (`### ` headings) with grep or sed; inside a topic, `#### ` headings sort the checks into steps, in working order. Each check is one line: `- [ ] **06.03** [Title](guide URL) — summary. [Markdown](guide URL.md)`.
 
 Delete `.seo-geo-checklist.md` at the end, or add it to `.gitignore`.
 

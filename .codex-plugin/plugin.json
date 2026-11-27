@@ -1,8 +1,8 @@
 {
     "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
     "name": "checklist-seo-geo",
-    "version": "1.2.1",
-    "description": "Audit and fix your project with the open SEO & GEO checklist of checklist-seo-geo.com: 897 checks, one practical guide per check and per stack.",
+    "version": "1.3.0",
+    "description": "Audit and fix your project with the open SEO & GEO checklist of checklist-seo-geo.com: 917 checks, one practical guide per check and per stack.",
     "author": {
         "name": "Maxime Gaul",
         "url": "https://github.com/maximegaul"

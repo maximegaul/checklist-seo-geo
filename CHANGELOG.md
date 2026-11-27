@@ -2,6 +2,12 @@
 
 Changes to the plugin. Changes to the checklist itself (new checks, updated guides) are listed on [checklist-seo-geo.com/en/changelog](https://checklist-seo-geo.com/en/changelog): the skills read the checklist online, so they always use its latest version.
 
+## 1.3.0 · 2026-11-27
+
+- Two new modules for `audit`: `media` (news sites and publishers: Discover, Google News, News sitemap, paywall, feeds, preferred sources) and `community` (forums, Q&A, comments: discussion markup, spam, indexing of threads and profiles, pagination).
+- `audit` reads the steps that now sort the checks of each topic (`#### ` headings of `checklist.md`).
+- The checklist has 917 checks in 49 topics: 20 new checks, including Speculation Rules, bfcache, Long Animation Frames, Consent Mode v2 and query fan-out.
+
 ## 1.2.1 · 2026-11-27
 
 - **Security**: the skills no longer pre-approve every `curl` command (`Bash(curl *)`), which allowed any host and uploads. They download pages through `fetch.sh`, which only fetches HTTPS pages of checklist-seo-geo.com into `.seo-geo-*.md` files; every other command asks for approval.

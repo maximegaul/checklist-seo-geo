@@ -57,14 +57,14 @@ def terminal(x, y, w, h, title, lines):
 
 # 1. Banner
 w, h = 1280, 640
-s = head(w, h, 'checklist-seo-geo: a Claude Code plugin that audits and fixes your project with 897 SEO and GEO checks')
+s = head(w, h, 'checklist-seo-geo: a Claude Code plugin that audits and fixes your project with 917 SEO and GEO checks')
 s += logo(64, 60, 40)
 s += f'<text x="118" y="88" font-family="{MONO}" font-size="20" fill="{TEXT}" font-weight="600">checklist<tspan fill="{MUTED}">-seo-geo</tspan></text>\n'
 s += f'<g transform="translate(64 150)"><rect width="196" height="32" rx="16" fill="none" stroke="{LIME}" stroke-opacity="0.6"/><circle cx="18" cy="16" r="4" fill="{LIME}"/><text x="32" y="21" font-family="{MONO}" font-size="13" fill="{LIME}">Claude Code plugin</text></g>\n'
-s += f'<text font-family="{SANS}" font-size="54" font-weight="700" fill="{TEXT}" letter-spacing="-1.5"><tspan x="62" y="262">897 SEO &amp; GEO checks,</tspan><tspan x="62" y="332">applied by</tspan></text>\n'
+s += f'<text font-family="{SANS}" font-size="54" font-weight="700" fill="{TEXT}" letter-spacing="-1.5"><tspan x="62" y="262">917 SEO &amp; GEO checks,</tspan><tspan x="62" y="332">applied by</tspan></text>\n'
 s += f'<text x="62" y="402" font-family="{SANS}" font-size="54" font-weight="700" fill="{LIME}" letter-spacing="-1.5">Claude Code.</text>\n'
 s += f'<text font-family="{SANS}" font-size="21" fill="{MUTED}"><tspan x="64" y="458">Audit and fix any codebase with the open checklist</tspan><tspan x="64" y="488">of checklist-seo-geo.com, one guide per check and per stack.</tspan></text>\n'
-for i, (label, value) in enumerate([('checks', '897'), ('topics', '47'), ('stacks', '30'), ('languages', '4')]):
+for i, (label, value) in enumerate([('checks', '917'), ('topics', '49'), ('stacks', '30'), ('languages', '4')]):
     x = 64 + i * 132
     s += f'<text x="{x}" y="566" font-family="{SANS}" font-size="30" font-weight="700" fill="{TEXT}">{value}</text><text x="{x}" y="592" font-family="{MONO}" font-size="13" fill="{MUTED}">{label}</text>\n'
 s += terminal(686, 130, 530, 392, 'claude · my-shop', [
@@ -111,15 +111,15 @@ s += '</svg>\n'
 open(f'{OUT}/how-it-works.svg', 'w').write(s)
 
 # 3. Checklist chart (real numbers from content/checklist.json)
-parts = [('SEO', 'Technical and editorial foundations', 18, 338), ('GEO', 'Visibility in generative engines', 10, 193),
-         ('International', 'Multilingual SEO and GEO', 9, 162), ('Management', 'Measurement, quality, maintenance', 7, 135),
-         ('Industry modules', 'Local, e-commerce, B2B', 3, 69)]
-prios = [('Critical', 347, LIME), ('Important', 491, '#8fb81f'), ('Complementary', 32, '#5d6b2a'), ('Experimental', 27, '#3a4020')]
+parts = [('SEO', 'Technical and editorial foundations', 18, 341), ('GEO', 'Visibility in generative engines', 10, 194),
+         ('International', 'Multilingual SEO and GEO', 9, 162), ('Management', 'Measurement, quality, maintenance', 7, 136),
+         ('Industry modules', 'Local, e-commerce, B2B, media, forums', 5, 84)]
+prios = [('Critical', 348, LIME), ('Important', 510, '#8fb81f'), ('Complementary', 32, '#5d6b2a'), ('Experimental', 27, '#3a4020')]
 w, h = 1280, 560
-s = head(w, h, 'What the checklist covers: 897 checks in 47 topics')
+s = head(w, h, 'What the checklist covers: 917 checks in 49 topics')
 s += f'<text x="64" y="74" font-family="{MONO}" font-size="14" fill="{LIME}" letter-spacing="2">WHAT IT CHECKS</text>\n'
-s += f'<text x="64" y="118" font-family="{SANS}" font-size="32" font-weight="700" fill="{TEXT}">897 checks in 47 topics</text>\n'
-maxv, bx, bw = 338, 400, 370
+s += f'<text x="64" y="118" font-family="{SANS}" font-size="32" font-weight="700" fill="{TEXT}">917 checks in 49 topics</text>\n'
+maxv, bx, bw = 341, 400, 370
 for i, (name, tag, topics, n) in enumerate(parts):
     y = 170 + i * 64
     s += f'<text x="64" y="{y + 4}" font-family="{SANS}" font-size="18" font-weight="600" fill="{TEXT}">{esc(name)}</text>'
@@ -133,7 +133,7 @@ s += f'<text x="{px}" y="{py + 4}" font-family="{SANS}" font-size="18" font-weig
 s += f'<text x="{px}" y="{py + 26}" font-family="{SANS}" font-size="13" fill="{MUTED}">The audit starts with critical and important checks.</text>\n'
 cx = px
 for name, n, col in prios:
-    seg = pw * n / 897
+    seg = pw * n / 917
     s += f'<rect x="{cx:.1f}" y="{py + 48}" width="{max(seg - 2, 2):.1f}" height="30" rx="4" fill="{col}"/>'
     cx += seg
 s += '\n'

@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://checklist-seo-geo.com"><img src="assets/banner.svg" alt="checklist-seo-geo: a Claude Code plugin that audits and fixes your project with 897 SEO and GEO checks" width="100%"></a>
+  <a href="https://checklist-seo-geo.com"><img src="assets/banner.svg" alt="checklist-seo-geo: a Claude Code plugin that audits and fixes your project with 917 SEO and GEO checks" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://checklist-seo-geo.com"><img src="https://img.shields.io/badge/checklist--seo--geo.com-897_checks-c6f432?labelColor=0b0c0e&style=flat-square" alt="897 checks"></a>
+  <a href="https://checklist-seo-geo.com"><img src="https://img.shields.io/badge/checklist--seo--geo.com-917_checks-c6f432?labelColor=0b0c0e&style=flat-square" alt="917 checks"></a>
   <img src="https://img.shields.io/badge/plugin-Claude_Code_·_Codex_·_Cursor-c6f432?labelColor=0b0c0e&style=flat-square" alt="Plugin for Claude Code, Codex and Cursor">
   <img src="https://img.shields.io/badge/languages-en_·_fr_·_es_·_de-eceef1?labelColor=0b0c0e&style=flat-square" alt="Languages: English, French, Spanish, German">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-eceef1?labelColor=0b0c0e&style=flat-square" alt="MIT licence"></a>
@@ -75,7 +75,7 @@ In Claude Code, the skills are `/checklist-seo-geo:audit` and `/checklist-seo-ge
 ## What it checks
 
 <p align="center">
-  <img src="assets/checklist.svg" alt="897 checks in 47 topics: SEO 338, GEO 193, International 162, Management 135, Industry modules 69. By priority: 347 critical, 491 important, 32 complementary, 27 experimental." width="100%">
+  <img src="assets/checklist.svg" alt="917 checks in 49 topics: SEO 341, GEO 194, International 162, Management 136, Industry modules 84. By priority: 348 critical, 510 important, 32 complementary, 27 experimental." width="100%">
 </p>
 
 The audit adapts the checklist to the project:
