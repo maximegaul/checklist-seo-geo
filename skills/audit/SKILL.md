@@ -1,6 +1,6 @@
 ---
 name: audit
-description: Audit the current project against the open SEO & GEO checklist of checklist-seo-geo.com (896 checks, one practical guide per check), fix what can be fixed in the code and write SEO-GEO-AUDIT.md. Use when the user asks for an SEO, GEO, AI search or technical SEO audit of their codebase or website.
+description: Audit the current project against the open SEO & GEO checklist of checklist-seo-geo.com (897 checks, one practical guide per check), fix what can be fixed in the code and write SEO-GEO-AUDIT.md. Use when the user asks for an SEO, GEO, AI search or technical SEO audit of their codebase or website.
 argument-hint: "[site URL] [lang: en|fr|es|de] [all]"
 allowed-tools: Bash(curl *)
 ---
@@ -16,6 +16,7 @@ Arguments: $ARGUMENTS
 - **Language** of the checklist: `en`, `fr`, `es` or `de`. Use the one given in the arguments, otherwise the user's language when it is one of these, otherwise `en`. Write the report in the user's language.
 - **Site address**: the URL given in the arguments, otherwise find the production address in the project (configuration, environment files, deployment settings). Ask the user if you cannot find it. Without an address, skip the live checks.
 - **Scope**: critical and important checks (`P0,P1`) by default; all priorities when the arguments contain `all`.
+- **Previous audit**: if `SEO-GEO-AUDIT.md` already exists at the root of the project, this is a follow-up audit: see step 3b.
 
 ## 2. Understand the project
 
@@ -38,6 +39,22 @@ curl -sL "https://checklist-seo-geo.com/{lang}/checklist.md?priorities=P0,P1&mod
 Do not load the whole file at once. Read it topic by topic (`### ` headings) with grep or sed. Each check is one line: `- [ ] **06.03** [Title](guide URL) — summary. [Markdown](guide URL.md)`.
 
 Delete `.seo-geo-checklist.md` at the end, or add it to `.gitignore`.
+
+## 3b. Follow-up audit: only what changed
+
+When `SEO-GEO-AUDIT.md` exists, read the date of that audit in its settings, then download the changelog of the checklist:
+
+```bash
+curl -sL "https://checklist-seo-geo.com/{lang}/{changelog}.md" -o .seo-geo-changelog.md
+```
+
+`{changelog}` is `changelog` in English, `nouveautes` in French, `novedades` in Spanish, `neuigkeiten` in German. Dates are `YYYY-MM-DD`. Then limit the audit to:
+
+- the checks listed in the announcements dated after the previous audit (new or changed checks);
+- the guides updated after the previous audit, in « Updated guides » (re-read them: the recommended implementation may have changed);
+- the checks the previous report left as « Code » and not done, or as « Outside the code ».
+
+When a date after the previous audit is marked as a general revision, or the user asks for it, run the full audit instead. Update `SEO-GEO-AUDIT.md` rather than rewriting it, and delete `.seo-geo-changelog.md` at the end.
 
 ## 4. Classify every check
 
@@ -62,7 +79,7 @@ When a check depends on the production server and you have the site address, tes
 
 Finish with `SEO-GEO-AUDIT.md` at the root of the project:
 
-- the settings used (language, site, stack, modules, priorities);
+- the date of the audit (`YYYY-MM-DD`) and the settings used (language, site, stack, modules, priorities);
 - a table per topic: check number, title linked to its guide, status, what you did, what is left for the user;
 - the list of actions outside the code, each with the link to its guide.
 

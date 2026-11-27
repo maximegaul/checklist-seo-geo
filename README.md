@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://checklist-seo-geo.com"><img src="assets/banner.svg" alt="checklist-seo-geo: a Claude Code plugin that audits and fixes your project with 896 SEO and GEO checks" width="100%"></a>
+  <a href="https://checklist-seo-geo.com"><img src="assets/banner.svg" alt="checklist-seo-geo: a Claude Code plugin that audits and fixes your project with 897 SEO and GEO checks" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://checklist-seo-geo.com"><img src="https://img.shields.io/badge/checklist--seo--geo.com-896_checks-c6f432?labelColor=0b0c0e&style=flat-square" alt="896 checks"></a>
+  <a href="https://checklist-seo-geo.com"><img src="https://img.shields.io/badge/checklist--seo--geo.com-897_checks-c6f432?labelColor=0b0c0e&style=flat-square" alt="897 checks"></a>
   <img src="https://img.shields.io/badge/plugin-Claude_Code_·_Codex_·_Cursor-c6f432?labelColor=0b0c0e&style=flat-square" alt="Plugin for Claude Code, Codex and Cursor">
   <img src="https://img.shields.io/badge/languages-en_·_fr_·_es_·_de-eceef1?labelColor=0b0c0e&style=flat-square" alt="Languages: English, French, Spanish, German">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-eceef1?labelColor=0b0c0e&style=flat-square" alt="MIT licence"></a>
@@ -64,6 +64,8 @@ No account, no API key, nothing to configure: the skills read the public Markdow
 /checklist-seo-geo:fix https://checklist-seo-geo.com/en/performance-core-web-vitals/enable-brotli-gzip
 ```
 
+Run `audit` again later: when `SEO-GEO-AUDIT.md` is already there, it only reviews what changed in the checklist since that audit (new checks, updated guides) and what the previous report left open.
+
 In Claude Code, the skills are `/checklist-seo-geo:audit` and `/checklist-seo-geo:fix`; in Codex, `$audit` and `$fix`. Every agent also reaches for them on its own when you ask for an SEO or GEO audit.
 
 <p align="center">
@@ -73,7 +75,7 @@ In Claude Code, the skills are `/checklist-seo-geo:audit` and `/checklist-seo-ge
 ## What it checks
 
 <p align="center">
-  <img src="assets/checklist.svg" alt="896 checks in 47 topics: SEO 337, GEO 193, International 162, Management 135, Industry modules 69. By priority: 347 critical, 490 important, 32 complementary, 27 experimental." width="100%">
+  <img src="assets/checklist.svg" alt="897 checks in 47 topics: SEO 338, GEO 193, International 162, Management 135, Industry modules 69. By priority: 347 critical, 491 important, 32 complementary, 27 experimental." width="100%">
 </p>
 
 The audit adapts the checklist to the project:
@@ -106,6 +108,10 @@ The checklist and its guides exist in English, French, Spanish and German. The s
 ## Without Claude Code
 
 Every page of [checklist-seo-geo.com](https://checklist-seo-geo.com) builds a ready-made prompt for Cursor, GitHub Copilot, ChatGPT or Claude, and the whole checklist is available in Markdown for any tool: [`/en/checklist.md`](https://checklist-seo-geo.com/en/checklist.md).
+
+## Changelog
+
+Plugin versions: [CHANGELOG.md](CHANGELOG.md). Checklist updates: [checklist-seo-geo.com/en/changelog](https://checklist-seo-geo.com/en/changelog).
 
 ## Licence
 
