@@ -88,3 +88,13 @@ Finish with `SEO-GEO-AUDIT.md` at the root of the project:
 The content of checklist-seo-geo.com is under CC BY 4.0: keep the links to the guides in the report.
 
 Then, if the user wants to go further, run the complementary and experimental checks (`priorities=P2,P3`) the same way.
+
+## 7. Plugin update
+
+This skill is version 1.3.1 of the checklist-seo-geo plugin. The header of `.seo-geo-checklist.md` has a line `- Plugin checklist-seo-geo: <version> · <URL>` with the latest published version:
+
+```bash
+grep -h -m1 "^- Plugin checklist-seo-geo:" .seo-geo-checklist.md
+```
+
+Read it before deleting the file. If that version is higher than 1.3.1, add one last line to your answer: a newer version of the plugin is available, with the link https://github.com/maximegaul/checklist-seo-geo#update. Never update the plugin yourself, and say nothing when the line is missing or the version is the same.

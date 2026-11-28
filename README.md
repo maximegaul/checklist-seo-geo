@@ -49,6 +49,16 @@ The plugin manifest is in `.cursor-plugin/`. A team admin can import this reposi
 
 No account, no API key, nothing to configure: the skills read the public Markdown versions of the checklist and of its guides.
 
+## Update
+
+The skills tell you when a newer version of the plugin is out: the checklist announces the latest version and they compare it with their own.
+
+- **Claude Code**: `claude plugin marketplace update checklist-seo-geo`, then `claude plugin update checklist-seo-geo@checklist-seo-geo`, and restart Claude Code. You can also turn on auto-update for this marketplace in `/plugin` › Marketplaces.
+- **Codex**: refresh the marketplace, then update the plugin from the plugins list.
+- **Cursor and other agents**: copy the `skills/` folder again from this repository.
+
+What changed in each version: [CHANGELOG.md](CHANGELOG.md) and the [releases](https://github.com/maximegaul/checklist-seo-geo/releases).
+
 ## Two skills
 
 | Command | What it does |

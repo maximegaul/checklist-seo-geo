@@ -46,3 +46,13 @@ Its sections: « In short », « Why it matters », « What it improves », « H
 5. Show the diff, explain what changed and what the user still has to do outside the code (Search Console, DNS, hosting panel, CDN dashboard), with the link to the guide.
 
 Never deploy, restart a service or change production settings without the user's explicit approval.
+
+## 4. Plugin update
+
+This skill is version 1.3.1 of the checklist-seo-geo plugin. The header of `.seo-geo-checklist.md` and of every guide has a line `- Plugin checklist-seo-geo: <version> · <URL>` with the latest published version:
+
+```bash
+grep -h -m1 "^- Plugin checklist-seo-geo:" .seo-geo-guide.md
+```
+
+Read it before deleting the file. If that version is higher than 1.3.1, add one last line to your answer: a newer version of the plugin is available, with the link https://github.com/maximegaul/checklist-seo-geo#update. Never update the plugin yourself, and say nothing when the line is missing or the version is the same.

@@ -2,6 +2,10 @@
 
 Changes to the plugin. Changes to the checklist itself (new checks, updated guides) are listed on [checklist-seo-geo.com/en/changelog](https://checklist-seo-geo.com/en/changelog): the skills read the checklist online, so they always use its latest version.
 
+## 1.3.1 · 2026-11-28
+
+- The skills tell you when a newer version of the plugin is available: the checklist announces the latest version in the header of its Markdown pages, and `audit` and `fix` compare it with their own. Nothing is updated without you. See [Update](README.md#update).
+
 ## 1.3.0 · 2026-11-27
 
 - Two new modules for `audit`: `media` (news sites and publishers: Discover, Google News, News sitemap, paywall, feeds, preferred sources) and `community` (forums, Q&A, comments: discussion markup, spam, indexing of threads and profiles, pagination).
