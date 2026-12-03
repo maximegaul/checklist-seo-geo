@@ -1,6 +1,6 @@
 # checklist-seo-geo (plugin Claude Code)
 
-Plugin et catalogue (marketplace) à la racine du dépôt : `.claude-plugin/plugin.json` et `.claude-plugin/marketplace.json` (Claude Code, aussi lu par Codex), `.codex-plugin/plugin.json` (Codex, schéma agent-plugins.org), `.cursor-plugin/plugin.json` (Cursor). Les trois partagent les skills `skills/audit` et `skills/fix` : garder leur texte neutre (pas de mention propre à Claude) et le même `version` dans les trois manifestes.
+Plugin et catalogue (marketplace) à la racine du dépôt : `.claude-plugin/plugin.json` et `.claude-plugin/marketplace.json` (Claude Code, aussi lu par Codex), `.codex-plugin/plugin.json` (Codex, schéma agent-plugins.org), `.cursor-plugin/plugin.json` (Grok Build, ex-Cursor, renommé le 30 novembre 2026 ; le dossier garde son nom). Les trois partagent les skills `skills/audit` et `skills/fix` : garder leur texte neutre (pas de mention propre à Claude) et le même `version` dans les trois manifestes.
 
 Les skills lisent en direct les versions Markdown de https://checklist-seo-geo.com (`/{langue}/checklist.md`, filtres `?modules=` et `?priorities=`, fiches en `.md`) : une modification du contenu des fiches ne demande rien ici.
 

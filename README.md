@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://checklist-seo-geo.com"><img src="https://img.shields.io/badge/checklist--seo--geo.com-917_checks-c6f432?labelColor=0b0c0e&style=flat-square" alt="917 checks"></a>
-  <img src="https://img.shields.io/badge/plugin-Claude_Code_·_Codex_·_Cursor-c6f432?labelColor=0b0c0e&style=flat-square" alt="Plugin for Claude Code, Codex and Cursor">
+  <img src="https://img.shields.io/badge/plugin-Claude_Code_·_Codex_·_Grok_Build-c6f432?labelColor=0b0c0e&style=flat-square" alt="Plugin for Claude Code, Codex and Grok Build (formerly Cursor)">
   <img src="https://img.shields.io/badge/languages-en_·_fr_·_es_·_de-eceef1?labelColor=0b0c0e&style=flat-square" alt="Languages: English, French, Spanish, German">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-eceef1?labelColor=0b0c0e&style=flat-square" alt="MIT licence"></a>
 </p>
@@ -39,9 +39,9 @@ codex plugin marketplace add maximegaul/checklist-seo-geo
 
 Then install **checklist-seo-geo** from the plugins list. The skills answer to `$audit` and `$fix`, or start on their own when you ask for an SEO or GEO audit.
 
-### Cursor
+### Grok Build (formerly Cursor)
 
-The plugin manifest is in `.cursor-plugin/`. A team admin can import this repository in the Cursor dashboard (Plugins › Add Marketplace › Import from Repo). For a single project, copy the `skills/` folder into `.cursor/skills/`. The skills show up when you type `/` in the Agent chat, or start on their own.
+Cursor was renamed Grok Build on 30 November 2026; folders and manifests keep their `cursor` names. The plugin manifest is in `.cursor-plugin/`. A team admin can import this repository in the dashboard (Plugins › Add Marketplace › Import from Repo). For a single project, copy the `skills/` folder into `.cursor/skills/`. The skills show up when you type `/` in the Agent chat, or start on their own.
 
 ### Any other agent
 
@@ -55,7 +55,7 @@ The skills tell you when a newer version of the plugin is out: the checklist ann
 
 - **Claude Code**: `claude plugin marketplace update checklist-seo-geo`, then `claude plugin update checklist-seo-geo@checklist-seo-geo`, and restart Claude Code. You can also turn on auto-update for this marketplace in `/plugin` › Marketplaces.
 - **Codex**: refresh the marketplace, then update the plugin from the plugins list.
-- **Cursor and other agents**: copy the `skills/` folder again from this repository.
+- **Grok Build (formerly Cursor) and other agents**: copy the `skills/` folder again from this repository.
 
 What changed in each version: [CHANGELOG.md](CHANGELOG.md) and the [releases](https://github.com/maximegaul/checklist-seo-geo/releases).
 
@@ -117,7 +117,7 @@ The checklist and its guides exist in English, French, Spanish and German. The s
 
 ## Without Claude Code
 
-Every page of [checklist-seo-geo.com](https://checklist-seo-geo.com) builds a ready-made prompt for Cursor, GitHub Copilot, ChatGPT or Claude, and the whole checklist is available in Markdown for any tool: [`/en/checklist.md`](https://checklist-seo-geo.com/en/checklist.md).
+Every page of [checklist-seo-geo.com](https://checklist-seo-geo.com) builds a ready-made prompt for Grok Build (formerly Cursor), GitHub Copilot, ChatGPT or Claude, and the whole checklist is available in Markdown for any tool: [`/en/checklist.md`](https://checklist-seo-geo.com/en/checklist.md).
 
 ## Changelog
 
