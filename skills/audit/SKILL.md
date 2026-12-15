@@ -1,6 +1,6 @@
 ---
 name: audit
-description: Audit the current project against the open SEO & GEO checklist of checklist-seo-geo.com (917 checks, one practical guide per check), fix what can be fixed in the code and write SEO-GEO-AUDIT.md. Use when the user asks for an SEO, GEO, AI search or technical SEO audit of their codebase or website.
+description: Audit the current project against the open SEO & GEO checklist of checklist-seo-geo.com (875 checks, one practical guide per check), fix what can be fixed in the code and write SEO-GEO-AUDIT.md. Use when the user asks for an SEO, GEO, AI search or technical SEO audit of their codebase or website.
 argument-hint: "[site URL] [lang: en|fr|es|de] [all]"
 allowed-tools: Bash(${CLAUDE_SKILL_DIR}/fetch.sh *)
 ---
@@ -91,10 +91,10 @@ Then, if the user wants to go further, run the complementary and experimental ch
 
 ## 7. Plugin update
 
-This skill is version 1.3.1 of the checklist-seo-geo plugin. The header of `.seo-geo-checklist.md` has a line `- Plugin checklist-seo-geo: <version> · <URL>` with the latest published version:
+This skill is version 1.3.2 of the checklist-seo-geo plugin. The header of `.seo-geo-checklist.md` has a line `- Plugin checklist-seo-geo: <version> · <URL>` with the latest published version:
 
 ```bash
 grep -h -m1 "^- Plugin checklist-seo-geo:" .seo-geo-checklist.md
 ```
 
-Read it before deleting the file. If that version is higher than 1.3.1, add one last line to your answer: a newer version of the plugin is available, with the link https://github.com/maximegaul/checklist-seo-geo#update. Never update the plugin yourself, and say nothing when the line is missing or the version is the same.
+Read it before deleting the file. If that version is higher than 1.3.2, add one last line to your answer: a newer version of the plugin is available, with the link https://github.com/maximegaul/checklist-seo-geo#update. Never update the plugin yourself, and say nothing when the line is missing or the version is the same.

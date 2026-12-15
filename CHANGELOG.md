@@ -2,6 +2,10 @@
 
 Changes to the plugin. Changes to the checklist itself (new checks, updated guides) are listed on [checklist-seo-geo.com/en/changelog](https://checklist-seo-geo.com/en/changelog): the skills read the checklist online, so they always use its latest version.
 
+## 1.3.2 · 2026-12-15
+
+- The checklist has 875 checks: 42 checks that duplicated another one were merged into it. Their old addresses redirect to the check that stays, so links and saved audits keep working.
+
 ## 1.3.1 · 2026-11-28
 
 - The skills tell you when a newer version of the plugin is available: the checklist announces the latest version in the header of its Markdown pages, and `audit` and `fix` compare it with their own. Nothing is updated without you. See [Update](README.md#update).

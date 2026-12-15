@@ -6,7 +6,7 @@ Les skills lisent en direct les versions Markdown de https://checklist-seo-geo.c
 
 À mettre à jour quand le site change (code source : dépôt `MG-Digital/seo-geo-checklist`) :
 
-- nombre de tâches (917), de thèmes (49), d'environnements (30), langues publiées (en, fr, es, de) : `plugin.json`, `marketplace.json`, `skills/*/SKILL.md`, `README.md`, `assets/*.svg` ;
+- nombre de tâches (875), de thèmes (49), d'environnements (30), langues publiées (en, fr, es, de) : `plugin.json`, `marketplace.json`, `skills/*/SKILL.md`, `README.md`, `assets/*.svg` ;
 - liste des environnements, modules (`local`, `ecommerce`, `saas`, `international`, `migration`, `media`, `community`), priorités (`P0` à `P3`), intitulés de section des fiches, format des lignes de `checklist.md` et de la page Nouveautés (`/{langue}/changelog.md`, `nouveautes.md`…), forme des URL : `skills/*/SKILL.md` ;
 - répartition par partie et par priorité : `assets/checklist.svg` ;
 - les numéros de tâche cités dans `assets/banner.svg` doivent exister.
